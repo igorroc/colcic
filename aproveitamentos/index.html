@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 	<head>
 		<meta charset="UTF-8" />
@@ -108,7 +108,16 @@
 										target="_blank"
 										href="../files/comp_curriculares/matriz_cic_2012.pdf"
 									>
-										<span> Fluxograma do Curso </span>
+										<span> Fluxograma do Curso (ingressos até 2022) </span>
+										<iconify-icon
+											icon="akar-icons:download"
+										></iconify-icon>
+									</a>
+									<a
+										target="_blank"
+										href="../files/comp_curriculares/matriz_cic_2023.pdf"
+									>
+										<span> Fluxograma do Curso (ingressos a partir de 2023) </span>
 										<iconify-icon
 											icon="akar-icons:download"
 										></iconify-icon>
@@ -132,7 +141,7 @@
 											icon="akar-icons:link-chain"
 										></iconify-icon>
 									</a>
-									<a
+									<!-- <a
 										target="_blank"
 										href="https://igorroc.github.io/finalcountdown/"
 									>
@@ -142,15 +151,9 @@
 										<iconify-icon
 											icon="akar-icons:link-chain"
 										></iconify-icon>
-									</a>
-									<a
-										target="_blank"
-										href="https://uesc.ilrocha.com/emails/"
-									>
-										<span> Email dos professores </span>
-										<iconify-icon
-											icon="akar-icons:link-chain"
-										></iconify-icon>
+									</a>-->
+									<a href="../email">
+										Email dos professores 
 									</a>
 									<a active href="../aproveitamentos">
 										Aproveitamento de Estudos
@@ -161,47 +164,36 @@
 									<a href="../complementares">
 										Atividades complementares (Barema)
 									</a>
+									<a href="../extensionistas">
+										Ações de Extensão
+									</a>		
+									<a href="../tcc"> 
+										Trabalhos de Conclusão de Curso 
+									</a>							
+									<!-- <a href="https://barema.colcic.uesc.br">
+                                        Gerador de Barema
+                                    </a> -->
 									<a
 										target="_blank"
 										href="../files/comp_curriculares/regulamentoestagio.pdf"
 									>
-										<span> Regulamento do Estágio </span>
+										<span> Regulamento do Estágio (ingressos até 2022)</span>
+										<iconify-icon
+											icon="akar-icons:download"
+										></iconify-icon>
+									</a>
+									<a
+										target="_blank"
+										href="../files/comp_curriculares/regulamentoestagio0.pdf"
+									>
+										<span> Regulamento do Estágio (ingressos a partir de 2023)</span>
 										<iconify-icon
 											icon="akar-icons:download"
 										></iconify-icon>
 									</a>
 								</ul>
 							</li>
-							<li
-								class="dropdown"
-								style="transition-delay: 100ms !important"
-							>
-								<span class="title">
-									<span> Colegiado </span>
-									<iconify-icon
-										icon="dashicons:arrow-down-alt2"
-									></iconify-icon>
-								</span>
-								<ul>
-									<a href="../colegiado">
-										Composição do colegiado
-									</a>
-									<a href="../calendario">
-										Calendário de Reuniões
-									</a>
-									<a
-										target="_blank"
-										href="http://nbcgib.uesc.br/dcetweb/"
-									>
-										<span>
-											Área para membros do COLCIC
-										</span>
-										<iconify-icon
-											icon="akar-icons:link-chain"
-										></iconify-icon>
-									</a>
-								</ul>
-							</li>
+
 							<li
 								class="dropdown"
 								style="transition-delay: 100ms !important"
@@ -228,16 +220,10 @@
 									</a>
 								</ul>
 							</li>
-							<a
-								target="_blank"
-								href="http://www.uesc.br/dcet/index.php?item=conteudo_informatica.php"
-							>
-								<span>Docentes</span>
-								<iconify-icon
-									icon="akar-icons:link-chain"
-								></iconify-icon>
-							</a>
+
+                            <a href="../colegiado"> Colegiado</a>
 							<a href="../contato">Contato</a>
+							<a href="../reserva">Reservas</a>
 						</ul>
 					</div>
 					<button class="iconMenu" onclick="toggleNavList()">
@@ -305,14 +291,22 @@
 									>
 										clicando aqui.
 									</a>
+									<ul>
+										<li><b>Observação: </b>Disciplinas realizadas à distância não são aceitas para convalidação, 
+											uma vez que o curso de Ciência da Computação da UESC é presencial.
+										</li>
+									</ul>
 								</li>
 								<li
 									class="scrollAnimation"
 									style="transition-delay: 200ms !important"
 								>
-									Caso esteja no prazo, ir ao protocolo geral
-									da UESC munido dos
-									<b>seguintes documentos</b>:
+									Caso esteja no prazo, enviar solicitação via 
+									<a
+									target="_blank"
+									href="https://www.uesc.br/proad/index.php?item=conteudo_gerad_protocolo.php"
+									><b>Peticionamento Eletrônico (SEI)</b></a> na aba <b>Peticionamento > Processo Novo > Aproveitamento de Estudos: Solicitação - Graduação</b>
+									munido dos <b>seguintes documentos</b>:
 								</li>
 
 								<ol type="a">
@@ -348,11 +342,18 @@
 											transition-delay: 500ms !important;
 										"
 									>
-										Protocolar o
-										<b>pedido de aproveitamento</b> de
-										estudos da disciplina cursada para a
-										disciplina pleiteada, indicando
-										<b> "código e nome da disciplina"</b>.
+										Requerimento para Aproveitamento de
+										Estudos <b>devidamente preenchido com:</b> Dados solicitados do requerente, Esclarecimento, Tabela de Equivalência (com dados das disciplinas cursada na IES de Origem e
+										pleiteada na UESC, indicando <b> código, nome e carga horária das disciplinas)</b>.
+									</li>
+									<li
+										class="scrollAnimation"
+										style="
+											transition-delay: 600ms !important;
+										"
+									>
+										Após a inserção dos documentos e preenchiemento das informações do novo processo no SEI,
+										<b> lembre-se de peticionar (clicando em "peticionar")</b> 
 									</li>
 								</ol>
 
@@ -376,8 +377,7 @@
 									para registros do aproveitamento de estudos
 									no sistema, ou não, conforme deferimento no
 									parecer. <b>Após essa etapa</b>, o aluno
-									pode <b>procurar o COLCIC</b> para
-									informações.
+									pode verificar o resultado no seu <b>histórico acadêmico</b>.
 								</li>
 								<li
 									class="scrollAnimation"
@@ -466,17 +466,11 @@
 					</div>
 
 					<div class="footerCopy">
-						<p>© 2022 - Todos os direitos reservados | COLCIC</p>
-						<p>
-							Desenvolvido por
-							<a
-								target="_blank"
-								href="https://ilrocha.com"
-								id="copyIgor"
-								>Igor Rocha</a
-							>
-						</p>
-					</div>
+                        <p>© 2022 - Todos os direitos reservados | COLCIC</p>
+                        <a href="../desenvolvedores.html" style="text-decoration: underline; color: rgb(90, 235, 115);">
+                            Conheça nossos desenvolvedores
+                        </a>
+                    </div>
 				</div>
 			</div>
 		</footer>

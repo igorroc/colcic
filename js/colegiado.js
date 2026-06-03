@@ -127,36 +127,35 @@ const composicao = [
 	{
 		materia: "Representação Discente",
 		departamento: "Computação",
-		membro: "Sr. Isaac Nascimento Lima",
+		membro: "Sr. Henrique Daniel Resende",
 	},
 	{
 		materia: "Representação Discente",
 		departamento: "Computação",
-		membro: "Sra. Isabelle Silva dos Santos da Cruz",
+		membro: "Sr. Lucas Pereira Ceu",
 	},
 	{
 		materia: "Representação Discente",
 		departamento: "Computação",
-		membro: "Sr. João Victor Oliveira Rupp",
+		membro: "Sr. Bruno Cardoso de Jesus",
 	},
 	{
 		materia: "Representação Discente",
 		departamento: "Computação",
-		membro: "Sra. Maira Gomes Santos",
+		membro: "Sra. Náthalie Lima Bomfim",
 	},
 	{
 		materia: "Representação Discente",
 		departamento: "Computação",
-		membro: "Sra. Maria Gabriella Araújo Oliveira",
+		membro: "Sr. Klaus Almeida Souza Santos",
 	},
 ]
 
 const coordenacao = [
-	{ name: "Hélder Conceição Almeida", role: "Coordenador" },
-	{ name: "Trícia Souto Santos", role: "Vice-Coordenadora" },
+	{ name: "Marta Magda Dornelles", role: "Coordenadora" },
+	{ name: "Jorge Lima de Oliveira Filho", role: "Vice-Coordenador" },
 	{ name: "Rita de Cássia Souza Dias da Silva", role: "Secretária" },
 	{ name: "Ramon Santos Costa", role: "Técnico de Informática" },
-	{ name: "Flávio Victor Souza de Melo", role: "Técnico de Informática" },
 ]
 
 const tblColegiado = document.querySelector("#tableColegiado .content")

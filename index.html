@@ -73,6 +73,7 @@
 		/>
 
 		<script src="https://code.iconify.design/iconify-icon/1.0.1/iconify-icon.min.js"></script>
+
 	</head>
 
 	<body>
@@ -101,11 +102,29 @@
 									>
 									<a
 										target="_blank"
-										href="../files/comp_curriculares/matriz_cic_2012.pdf"
+										href="files/comp_curriculares/matriz_cic_2012.pdf"
 									>
-										<span> Fluxograma do Curso </span>
+										<span> Fluxograma do Curso (ingressos até 2022) </span>
 										<iconify-icon
 											icon="akar-icons:download"
+										></iconify-icon>
+									</a>
+									<a
+										target="_blank"
+										href="files/comp_curriculares/matriz_cic_2023.pdf"
+									>
+										<span> Fluxograma do Curso (ingressos a partir de 2023) </span>
+										<iconify-icon
+											icon="akar-icons:download"
+										></iconify-icon>
+									</a>									
+									<a
+										target="_self"
+										href="#horarios"
+									>
+										<span> Horários </span>
+										<iconify-icon
+											icon="dashicons:calendar-alt"
 										></iconify-icon>
 									</a>
 								</ul>
@@ -127,7 +146,7 @@
 											icon="akar-icons:link-chain"
 										></iconify-icon>
 									</a>
-									<a
+									<!-- <a
 										target="_blank"
 										href="https://igorroc.github.io/finalcountdown/"
 									>
@@ -137,15 +156,9 @@
 										<iconify-icon
 											icon="akar-icons:link-chain"
 										></iconify-icon>
-									</a>
-									<a
-										target="_blank"
-										href="https://uesc.ilrocha.com/emails/"
-									>
-										<span> Email dos professores </span>
-										<iconify-icon
-											icon="akar-icons:link-chain"
-										></iconify-icon>
+									</a>-->
+									<a href="../email">
+										Email dos professores 
 									</a>
 									<a href="./aproveitamentos">
 										Aproveitamento de Estudos
@@ -156,44 +169,33 @@
 									<a href="./complementares">
 										Atividades complementares (Barema)
 									</a>
+									<a href="../extensionistas">
+										Ações de Extensão
+									</a>
+									<a href="../tcc"> 
+										Trabalhos de Conclusão de Curso 
+									</a>									
 									<a
 										target="_blank"
 										href="../files/comp_curriculares/regulamentoestagio.pdf"
 									>
-										<span> Regulamento do Estágio </span>
+										<span> Regulamento do Estágio (ingressos até 2022)</span>
 										<iconify-icon
 											icon="akar-icons:download"
 										></iconify-icon>
 									</a>
-								</ul>
-							</li>
-							<li class="dropdown">
-								<span class="title">
-									<span> Colegiado </span>
-									<iconify-icon
-										icon="dashicons:arrow-down-alt2"
-									></iconify-icon>
-								</span>
-								<ul>
-									<a href="./colegiado">
-										Composição do colegiado
-									</a>
-									<a href="./calendario">
-										Calendário de Reuniões
-									</a>
 									<a
 										target="_blank"
-										href="http://nbcgib.uesc.br/dcetweb/"
+										href="../files/comp_curriculares/regulamentoestagio0.pdf"
 									>
-										<span>
-											Área para membros do COLCIC
-										</span>
+										<span> Regulamento do Estágio (ingressos a partir de 2023)</span>
 										<iconify-icon
-											icon="akar-icons:link-chain"
+											icon="akar-icons:download"
 										></iconify-icon>
-									</a>
+									</a>								
 								</ul>
 							</li>
+	
 							<li class="dropdown">
 								<span class="title">
 									<span> Diversos </span>
@@ -216,16 +218,10 @@
 									</a>
 								</ul>
 							</li>
-							<a
-								target="_blank"
-								href="http://www.uesc.br/dcet/index.php?item=conteudo_informatica.php"
-							>
-								<span>Docentes</span>
-								<iconify-icon
-									icon="akar-icons:link-chain"
-								></iconify-icon>
-							</a>
+
+							<a href="./colegiado"> Colegiado</a>
 							<a href="./contato">Contato</a>
+							<a href="./reserva">Reservas</a>
 						</ul>
 					</div>
 					<button class="iconMenu" onclick="toggleNavList()">
@@ -249,7 +245,7 @@
 				<div class="MaxWidthWrapper">
 					<div class="mainWrapper">
 						<div class="mainContent">
-							<h2>Bem vindo(a) ao</h2>
+							<h2>Bem vindo(a) à página do</h2>
 							<h1>
 								Colegiado de <br />
 								<b>Ciência da Computação</b>
@@ -296,25 +292,25 @@
 								<p>Discord</p>
 							</a>
 							<a
-								class="item"
-								href="https://t.me/+eXbZLjiXlyA0NDcx"
-								target="_blank"
+							class="item"
+							href="https://www.instagram.com/colcic_uesc/"
+							target="_blank"
 							>
-								<iconify-icon
-									icon="akar-icons:telegram-fill"
-								></iconify-icon>
-								<p>Telegram</p>
-							</a>
-							<a
-								class="item"
-								href="https://www.instagram.com/colcic_uesc/"
-								target="_blank"
-							>
-								<iconify-icon
-									icon="ant-design:instagram-filled"
-								></iconify-icon>
-								<p>Instagram</p>
-							</a>
+							<iconify-icon
+							icon="ant-design:instagram-filled"
+							></iconify-icon>
+							<p>Instagram</p>
+						</a>
+						<a
+							class="item"
+							href="https://www.facebook.com/colcic.uesc/"
+							target="_blank"
+						>
+							<iconify-icon
+								icon="akar-icons:facebook-fill"
+							></iconify-icon>
+							<p>Facebook</p>
+						</a>
 						</div>
 					</div>
 				</div>
@@ -322,8 +318,30 @@
 			<section variant>
 				<div class="MaxWidthWrapper">
 					<div class="entidades">
-						<h1>Entidades</h1>
+						<h1>Instituições e unidades parceiras</h1>
 						<div class="cardList">
+							<div
+								class="card scrollAnimation"
+								style="transition-delay: 100ms !important"
+							>
+								<img
+									src="./assets/entidades/ccam.png"
+									alt="Logo do CCAM"
+								/>
+								<h2>CCAM</h2>
+								<p>
+									Centro de Computação Avançada e Multidisciplinar
+								</p>
+								<a
+									target="_blank"
+									href="http://ccam.uesc.br"
+								>
+									<span>Saiba mais</span>
+									<iconify-icon
+										icon="dashicons:arrow-right-alt2"
+									></iconify-icon>
+								</a>
+							</div>
 							<div class="card scrollAnimation">
 								<img
 									src="./assets/entidades/tecno.png"
@@ -343,34 +361,11 @@
 							</div>
 							<div
 								class="card scrollAnimation"
-								style="transition-delay: 100ms !important"
-							>
-								<img
-									src="./assets/entidades/nbcgib.png"
-									alt="Logo da TecnoJr"
-								/>
-								<h2>NBCGIB</h2>
-								<p>
-									Núcleo de Biologia Computacional e Gestão de
-									Informações Biotecnológicas
-								</p>
-								<a
-									target="_blank"
-									href="http://labbi.uesc.br/nbcgib/"
-								>
-									<span>Saiba mais</span>
-									<iconify-icon
-										icon="dashicons:arrow-right-alt2"
-									></iconify-icon>
-								</a>
-							</div>
-							<div
-								class="card scrollAnimation"
 								style="transition-delay: 200ms !important"
 							>
 								<img
 									src="./assets/entidades/ppgmc.png"
-									alt="Logo da TecnoJr"
+									alt="Logo do PPGMC"
 								/>
 								<h2>PPGMC</h2>
 								<p>
@@ -389,57 +384,11 @@
 							</div>
 							<div
 								class="card scrollAnimation"
-								style="transition-delay: 300ms !important"
-							>
-								<img
-									src="./assets/entidades/dcet.png"
-									alt="Logo da TecnoJr"
-								/>
-								<h2>DCET</h2>
-								<p>
-									Departamento de Ciências Exatas e
-									Tecnológicas
-								</p>
-								<a
-									target="_blank"
-									href="http://www.uesc.br/dcet/"
-								>
-									<span>Saiba mais</span>
-									<iconify-icon
-										icon="dashicons:arrow-right-alt2"
-									></iconify-icon>
-								</a>
-							</div>
-							<div
-								class="card scrollAnimation"
-								style="transition-delay: 400ms !important"
-							>
-								<img
-									src="./assets/entidades/cepedi.png"
-									alt="Logo da TecnoJr"
-								/>
-								<h2>CEPEDI</h2>
-								<p>
-									Centro de Pesquisa, Desenvolvimento e
-									Inovação
-								</p>
-								<a
-									target="_blank"
-									href="http://www.cepedi.org.br/"
-								>
-									<span>Saiba mais</span>
-									<iconify-icon
-										icon="dashicons:arrow-right-alt2"
-									></iconify-icon>
-								</a>
-							</div>
-							<div
-								class="card scrollAnimation"
 								style="transition-delay: 500ms !important"
 							>
 								<img
 									src="./assets/entidades/cacic.png"
-									alt="Logo da TecnoJr"
+									alt="Logo do CACIC"
 								/>
 								<h2>CACIC</h2>
 								<p>Centro Acadêmico de Ciência da Computação</p>
@@ -459,7 +408,7 @@
 							>
 								<img
 									src="./assets/entidades/nit.png"
-									alt="Logo da TecnoJr"
+									alt="Logo do NIT"
 								/>
 								<h2>NIT</h2>
 								<p>Núcleo de Inovação e Tecnologia</p>
@@ -479,36 +428,13 @@
 							>
 								<img
 									src="./assets/entidades/sbc.png"
-									alt="Logo da TecnoJr"
+									alt="Logo da SBC"
 								/>
 								<h2>SBC</h2>
 								<p>Sociedade Brasileira de Computação</p>
 								<a
 									target="_blank"
 									href="http://www.sbc.org.br/"
-								>
-									<span>Saiba mais</span>
-									<iconify-icon
-										icon="dashicons:arrow-right-alt2"
-									></iconify-icon>
-								</a>
-							</div>
-							<div
-								class="card scrollAnimation"
-								style="transition-delay: 800ms !important"
-							>
-								<img
-									src="./assets/entidades/erbase.png"
-									alt="Logo da TecnoJr"
-								/>
-								<h2>ERBASE</h2>
-								<p>
-									Escola Regional de Computação Bahia, Alagoas
-									e Sergipe
-								</p>
-								<a
-									target="_blank"
-									href="http://www.sbc.org.br/erbase2019"
 								>
 									<span>Saiba mais</span>
 									<iconify-icon
@@ -523,84 +449,66 @@
 			<section>
 				<div class="MaxWidthWrapper">
 					<div class="academicos">
-						<h1>Acadêmicos</h1>
-						<p>
-							Clique no item desejado para ter acesso ao arquivo
-							ou ao site!
-						</p>
+						<h1>Horários</h1>
 						<div class="wrapperSlideShow">
-							<!-- <div class="controls">
-								<div class="prev">
-									<iconify-icon
-										icon="dashicons:arrow-left-alt2"
-									></iconify-icon>
-								</div>
-								<div class="next">
-									<iconify-icon
-										icon="dashicons:arrow-right-alt2"
-									></iconify-icon>
-								</div>
-							</div> -->
-							<div class="slideShow">
+							<div id="horarios" class="slideShow">
 								<a
 									class="slide"
 									target="_blank"
-									href="../files/horarios/COLCIC_Horarios_2023.1_VERSAO_0.2.pdf"
+									href="https://docs.google.com/spreadsheets/d/e/2PACX-1vRVML_49tn0ZfbbA_o2Yh-0RnsM2qXu46avzZspaH1MR1keE4ns5MQWsQMwZJpM8Q/pubhtml"
 								>
 									<span class="icon">
 										<iconify-icon
 											icon="ant-design:calendar-filled"
 										></iconify-icon>
 									</span>
-									<p>Horário 2023.1<br><span class="">atualizado em 03/11/2022</span></p>
+									<p><b>Horário 2026.1</b>
+										<br>
+										<span class="comment">atualizado em 04/02/2026</span>
+									</p>
 								</a>
 								<a
 									class="slide"
 									target="_blank"
-									href="../files/horarios/COLCIC_Horarios_2022.2_Versao_1_final_prof_fisica.pdf"
+									href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS_d6uDCMhy7Dwnk6cajSxAo_vLqFwEooD-rVj88ZKpDVZ_P25vUCu0-vviI4BMSw/pubhtml"
 								>
 									<span class="icon">
 										<iconify-icon
 											icon="ant-design:calendar-filled"
 										></iconify-icon>
 									</span>
-									<p>Horário de 2022.2<br><span class="">Final</span></p>
+									<p>Horário 2025.2
+										<br>
+										<span class="comment">atualizado em 22/05/2025</span>
+									</p>
 								</a>
 								<a
 									class="slide"
 									target="_blank"
-									href="../files/horarios/COLCIC_Horarios_2022_1_V1.10_20220312.pdf"
+									href="https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vR9dwrJFP59H3OUOeDAXQuw62sVIaZpJakzMX0swI9m2cNWLnnsGAEpLef0efj7tv8Dn79soKyr00bP/pubhtml"
 								>
 									<span class="icon">
 										<iconify-icon
 											icon="ant-design:calendar-filled"
 										></iconify-icon>
 									</span>
-									<p>Horário de 2022.1<br><span class="">Final</span></p>
+									<p>Horário 2025.1
+										<br>
+										<span class="comment">atualizado em 13/03/2025</span>
+									</p>
 								</a>
 								<a
 									class="slide"
 									target="_blank"
-									href="http://www.prograd.uesc.br/PortalSagres/Acesso.aspx"
+									href="https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vSIbdhmxa9zbhcSG6rt21BGeT766s2cYh4ZerjSpfKWNMeJrZb31KpQMRn33aaYzZ2d0YnSR-ETKpym/pubhtml"
 								>
 									<span class="icon">
 										<iconify-icon
-											icon="cib:stripe-s"
+											icon="ant-design:calendar-filled"
 										></iconify-icon>
 									</span>
-									<p>SAGRES<br><span class="">&nbsp;</span></p>
-								</a>
-								<a
-									class="slide"
-									target="_blank"
-									href="http://www.uesc.br/biblioteca/"
-								>
-									<span class="icon">
-										<iconify-icon
-											icon="ph:books-fill"
-										></iconify-icon>
-									</span>
-									<p>Biblioteca<br><span class="">&nbsp;</span></p>
+									<p><i>Horário 2024.2</i>
+									</p>
 								</a>
 							</div>
 						</div>
@@ -704,20 +612,28 @@
 								<p>Rodovia Jorge Amado, Km 16, Salobrinho</p>
 								<p>CEP 45662-900. Ilhéus-Bahia</p>
 							</a>
-						</div>
+						</div>			
+					</div>
+
+					<div class="footerLogosLarge">
+							<a target="_blank" href="https://www.uesc.br">
+								<img src="./assets/uesc.png" alt="UESC" />
+							</a>
+							
+							<a target="_blank" href="https://www.ba.gov.br">
+								<img src="./assets/ba.png" alt="Governo da Bahia" />
+							</a>
+
+							<a target="_blank" href=" https://ccam.uesc.br">
+								<img src="./assets/ccam.png" alt="CCAM" />
+							</a>
 					</div>
 
 					<div class="footerCopy">
 						<p>© 2022 - Todos os direitos reservados | COLCIC</p>
-						<p>
-							Desenvolvido por
-							<a
-								target="_blank"
-								href="https://ilrocha.com"
-								id="copyIgor"
-								>Igor Rocha</a
-							>
-						</p>
+						<a href="../desenvolvedores.html" style="text-decoration: underline; color: #f0e63a;">
+							Conheça nossos desenvolvedores
+						</a>
 					</div>
 				</div>
 			</div>
@@ -726,5 +642,14 @@
 		<script src="./js/header.js"></script>
 		<script src="./js/goToTop.js"></script>
 		<script src="./js/scrollAnimation.js"></script>
+<!-- script de neve para o Natal
+	<script src='https://code.jquery.com/jquery-2.1.0.js'></script>
+		<script src='https://loktar00.github.io/JQuery-Snowfall/snowfall.jquery.min.js'></script>
+			<script>
+			$( document ).ready(function() {
+				$(document).snowfall({shadow : true, round : true,  minSize: 5, maxSize:8});
+			}); 
+			</script>
+-->
 	</body>
 </html>
