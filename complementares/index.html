@@ -101,7 +101,16 @@
 										target="_blank"
 										href="../files/comp_curriculares/matriz_cic_2012.pdf"
 									>
-										<span> Fluxograma do Curso </span>
+										<span> Fluxograma do Curso (ingressos até 2022) </span>
+										<iconify-icon
+											icon="akar-icons:download"
+										></iconify-icon>
+									</a>
+									<a
+										target="_blank"
+										href="../files/comp_curriculares/matriz_cic_2023.pdf"
+									>
+										<span> Fluxograma do Curso (ingressos a partir de 2023) </span>
 										<iconify-icon
 											icon="akar-icons:download"
 										></iconify-icon>
@@ -125,7 +134,7 @@
 											icon="akar-icons:link-chain"
 										></iconify-icon>
 									</a>
-									<a
+									<!-- <a
 										target="_blank"
 										href="https://igorroc.github.io/finalcountdown/"
 									>
@@ -135,15 +144,9 @@
 										<iconify-icon
 											icon="akar-icons:link-chain"
 										></iconify-icon>
-									</a>
-									<a
-										target="_blank"
-										href="https://uesc.ilrocha.com/emails/"
-									>
-										<span> Email dos professores </span>
-										<iconify-icon
-											icon="akar-icons:link-chain"
-										></iconify-icon>
+									</a>-->
+									<a href="../email">
+										Email dos professores 
 									</a>
 									<a href="../aproveitamentos">
 										Aproveitamento de Estudos
@@ -154,44 +157,36 @@
 									<a active href="../complementares">
 										Atividades complementares (Barema)
 									</a>
+									<a href="../extensionistas">
+										Ações de Extensão
+									</a>	
+									<a href="../tcc"> 
+										Trabalhos de Conclusão de Curso 
+									</a>								
+									<!-- <a href="https://barema.colcic.uesc.br">
+                                        Gerador de Barema
+                                    </a> -->
 									<a
 										target="_blank"
 										href="../files/comp_curriculares/regulamentoestagio.pdf"
 									>
-										<span> Regulamento do Estágio </span>
+										<span> Regulamento do Estágio (ingressos até 2022)</span>
+										<iconify-icon
+											icon="akar-icons:download"
+										></iconify-icon>
+									</a>
+									<a
+										target="_blank"
+										href="../files/comp_curriculares/regulamentoestagio0.pdf"
+									>
+										<span> Regulamento do Estágio (ingressos a partir de 2023)</span>
 										<iconify-icon
 											icon="akar-icons:download"
 										></iconify-icon>
 									</a>
 								</ul>
 							</li>
-							<li class="dropdown">
-								<span class="title">
-									<span> Colegiado </span>
-									<iconify-icon
-										icon="dashicons:arrow-down-alt2"
-									></iconify-icon>
-								</span>
-								<ul>
-									<a href="../colegiado">
-										Composição do colegiado
-									</a>
-									<a href="../calendario">
-										Calendário de Reuniões
-									</a>
-									<a
-										target="_blank"
-										href="http://nbcgib.uesc.br/dcetweb/"
-									>
-										<span>
-											Área para membros do COLCIC
-										</span>
-										<iconify-icon
-											icon="akar-icons:link-chain"
-										></iconify-icon>
-									</a>
-								</ul>
-							</li>
+
 							<li class="dropdown">
 								<span class="title">
 									<span> Diversos </span>
@@ -215,16 +210,10 @@
 									</a>
 								</ul>
 							</li>
-							<a
-								target="_blank"
-								href="http://www.uesc.br/dcet/index.php?item=conteudo_informatica.php"
-							>
-								<span>Docentes</span>
-								<iconify-icon
-									icon="akar-icons:link-chain"
-								></iconify-icon>
-							</a>
+
+							<a href="../colegiado"> Colegiado</a>
 							<a href="../contato">Contato</a>
+							<a href="../reserva">Reservas</a>
 						</ul>
 					</div>
 					<button class="iconMenu" onclick="toggleNavList()">
@@ -277,88 +266,73 @@
 					<div class="instrucoes">
 						<h2>Instruções</h2>
 						<div class="text">
-							<p class="scrollAnimation">
-								Leia o procedimento abaixo. Preencha e imprima o
-								Barema clicando
-								<a
-									target="_blank"
-									href="http://nbcgib.uesc.br/colcic/baremacompl.html"
-									>aqui</a
-								>
-							</p>
 							<ol>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 0ms !important"
-								>
-									Junte
-									<b
-										>cópias de todos os comprovantes e
-										numere sequencialmente</b
-									>
-									as folhas no canto superior direito;
+								<li class="scrollAnimation" style="transition-delay: 0ms !important">
+									Escolha uma das formas para gerar seu <b>Barema de Atividades Complementares</b>:
+									<ul>
+										<li>
+											<b>Opção A:</b> Utilize a nossa ferramenta
+											 para montar o Barema de forma rápida <a href="https://barema.colcic.uesc.br"><b>clicando aqui</b></a>. 
+											<ul>
+												<li>
+													Nesse caso, pule os passos 2 a 5,
+										     		monte seu barema e vá para o passo 6.
+											 	</li>
+											</ul>
+										</li>
+										<li>
+											<b>Opção B:</b> Faça uma cópia do modelo em planilha clicando 
+											<a target="_blank" href="https://docs.google.com/spreadsheets/d/1URTjQdUb_4VHg7V-VUo53xPQexYkQwLijmIjwIvMxIU/edit?usp=sharing"><b>aqui</b></a>. 
+											<ul>
+												<li>
+													Para montagem manual, siga os passos a seguir.
+												</li>
+											</ul>
+											
+										</li>
+									</ul>
 								</li>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 100ms !important"
-								>
-									<b>Some a carga horária</b> de cada
-									atividade respeitando a orientação do
-									Barema;
+
+								<li class="scrollAnimation" style="transition-delay: 100ms !important">
+									Junte <b>cópias de todos os comprovantes</b> e numere as folhas sequencialmente no canto superior direito.
 								</li>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 200ms !important"
-								>
-									No Barema, <b>preencha a coluna</b> "Carga
-									horária cumprida" com o
-									<b>somatório da carga horária</b>
-									das atividades realizadas correspondentes ao
-									item do Barema;
+
+								<li class="scrollAnimation" style="transition-delay: 200ms !important">
+									No Barema, certifique-se de que a <b>"Carga horária cumprida"</b> e a coluna <b>"Comprovante na folha"</b> (indicando o número da página) estejam preenchidas corretamente para cada item.
 								</li>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 300ms !important"
-								>
-									Na mesma linha do Barema, na coluna
-									"Comprovante na folha",
-									<b>
-										indique o(s) número(s) da(s) folha(s)
-										correspondente(s)
-									</b>
-									à soma das cargas horárias por Atividade;
+
+								<li class="scrollAnimation" style="transition-delay: 300ms !important">
+									Verifique o <b>TOTAL DE HORAS</b>:
+									<ul>
+										<li>Ingressantes <b>antes de 2023</b>: mínimo de 200 horas.</li>
+										<li>Ingressantes <b>a partir de 2023</b>: mínimo de 120 horas.</li>
+									</ul>
 								</li>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 400ms !important"
-								>
-									Ao final,
-									<b>clique no botão "TOTAL HORAS"</b>, caso
-									seja 200 horas ou mais, imprima, junte aos
-									comprovantes e entre com Requisição no
-									Protocolo;
+
+								<li class="scrollAnimation" style="transition-delay: 400ms !important">
+									Junte ao Barema os comprovantes.
 								</li>
-								<li
-									class="scrollAnimation"
-									style="transition-delay: 500ms !important"
-								>
-									Solicite ao atendente do Protocolo dar "fé
-									pública" nas cópias dos comprovantes
-									conforme os originais, para
-									<b>autenticação</b>.
+
+								<li class="scrollAnimation" style="transition-delay: 500ms !important">
+									Após a montagem do seu <b>Barema de Atividades Complementares</b>, abra o processo via 
+									<a target="_blank" href="https://www.uesc.br/proad/index.php?item=conteudo_gerad_protocolo.php"><b>Peticionamento Eletrônico</b></a>.
 								</li>
+
+								<li class="scrollAnimation" style="transition-delay: 600ms !important">
+									Aguarde a análise do Colegiado. Você poderá conferir o lançamento das horas emitindo seu histórico no Sistema Acadêmico.
+								</li>								
 							</ol>
 						</div>
 					</div>
 				</div>
 			</section>
-
+			<!--
 			<section>
 				<div class="MaxWidthWrapper">
 					<div class="atividades" id="atividades">
 						<div class="title">
 							<h2>Atividades complementares válidas</h2>
-							<p>Conforme Projeto Pedagógico do Curso</p>
+							<p>Conforme Projeto Pedagógico do Curso e Ano de ingresso</p>
 							<p class="hint">
 								Passe o mouse por cima de um card para ver mais
 								informações
@@ -371,7 +345,7 @@
 					</div>
 				</div>
 			</section>
-
+			-->
 			<section>
 				<div class="MaxWidthWrapper">
 					<p class="atividadesFooter">
@@ -384,8 +358,8 @@
 						apresentando, no último semestre,
 						<b>cópias autenticadas de todos os certificados</b> para
 						que sejam computadas as horas.
-						<b class="danger">O não comprimento</b> das
-						<b class="danger"> 200 horas</b> de atividades
+						<b class="danger">O não cumprimento</b> das
+						<b class="danger"> 200 ou 120 horas (conforme data de ingresso no curso)</b> de atividades
 						complementares
 						<b class="danger">inviabiliza a colação de grau </b>
 						do aluno. O aluno poderá verificar junto ao colegiado, a
@@ -462,17 +436,11 @@
 					</div>
 
 					<div class="footerCopy">
-						<p>© 2022 - Todos os direitos reservados | COLCIC</p>
-						<p>
-							Desenvolvido por
-							<a
-								target="_blank"
-								href="https://ilrocha.com"
-								id="copyIgor"
-								>Igor Rocha</a
-							>
-						</p>
-					</div>
+                        <p>© 2022 - Todos os direitos reservados | COLCIC</p>
+                        <a href="../desenvolvedores.html" style="text-decoration: underline; color: rgb(90, 235, 115);">
+                            Conheça nossos desenvolvedores
+                        </a>
+                    </div>
 				</div>
 			</div>
 		</footer>
